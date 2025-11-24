@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Ethics Hub - Filosofia, Etica e Società nell'Intelligenza Artificiale</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-icon">🤖</span>
+                <h1>AI Ethics Hub</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#concepts" class="nav-link">Concetti</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h2 class="hero-title">
+                    L'Etica dell'<span class="gradient-text">Intelligenza Artificiale</span>
+                </h2>
+                <p class="hero-subtitle">
+                    Esplora i concetti filosofici, etici e sociali che definiscono il futuro dell'AI.
+                    Scopri le opinioni dei maggiori esperti mondiali, vota e partecipa alla discussione.
+                </p>
+                <div class="hero-cta">
+                    <a href="#concepts" class="btn btn-primary">Esplora i Concetti</a>
+                    <a href="#about" class="btn btn-outline">Scopri di più</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-number" id="conceptCount">6</div>
+                    <div class="stat-label">Macro Concetti</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="expertCount">24</div>
+                    <div class="stat-label">Esperti</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="opinionCount">48</div>
+                    <div class="stat-label">Opinioni</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concepts Section -->
+    <section id="concepts" class="concepts-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Macro Concetti</h2>
+                <p class="section-subtitle">Esplora le dimensioni fondamentali dell'etica AI</p>
+            </div>
+
+            <!-- Filter & Sort -->
+            <div class="controls">
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">Tutti</button>
+                    <button class="filter-btn" data-filter="ethics">Etica</button>
+                    <button class="filter-btn" data-filter="society">Società</button>
+                    <button class="filter-btn" data-filter="technology">Tecnologia</button>
+                </div>
+                <div class="sort-group">
+                    <select id="sortSelect" class="sort-select">
+                        <option value="default">Ordine Predefinito</option>
+                        <option value="votes">Più Votate</option>
+                        <option value="recent">Più Recenti</option>
+                        <option value="comments">Più Commentate</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Concepts Grid -->
+            <div id="conceptsGrid" class="concepts-grid">
+                <!-- Concepts will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Il Progetto</h2>
+                    <p class="about-description">
+                        AI Ethics Hub è una piattaforma interattiva dedicata alla raccolta e discussione
+                        dei principali temi etici, filosofici e sociali legati all'intelligenza artificiale.
+                    </p>
+                    <p class="about-description">
+                        Raccogliamo le opinioni dei più importanti ricercatori, filosofi e policy maker
+                        del settore, permettendo alla community di votare e commentare per stimolare
+                        un dibattito costruttivo sul futuro dell'AI.
+                    </p>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <span class="feature-icon">💭</span>
+                            <div>
+                                <h3>Opinioni Esperte</h3>
+                                <p>Prospettive dei leader mondiali nel campo dell'AI ethics</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🗳️</span>
+                            <div>
+                                <h3>Vota e Discuti</h3>
+                                <p>Esprimi la tua opinione e partecipa al dibattito</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🌐</span>
+                            <div>
+                                <h3>Community Globale</h3>
+                                <p>Unisciti a una comunità internazionale di pensatori critici</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Concept Details -->
+    <div id="conceptModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div id="modalBody">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🤖</span>
+                    <span>AI Ethics Hub</span>
+                </div>
+                <p class="footer-text">
+                    Un progetto open source per discutere il futuro dell'intelligenza artificiale
+                </p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">GitHub</a>
+                    <a href="#" class="footer-link">Contribuisci</a>
+                    <a href="#" class="footer-link">Privacy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
